@@ -2,7 +2,7 @@
 
 Production-grade PostgreSQL operational playbooks from 20+ years of SLA-critical database operations.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange)](LICENSE)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14%20%7C%2015%20%7C%2016-blue)
 ![Patroni](https://img.shields.io/badge/Patroni-3.x-green)
 
@@ -43,4 +43,4 @@ Database teams under SLAs need repeatable, safe procedures to keep PostgreSQL hi
 - Wire CI for markdownlint, shellcheck, and SQL syntax checks
 
 ## License
-MIT. See `LICENSE` for details.
+PolyForm Noncommercial 1.0.0. Noncommercial use only; contact the author for commercial licensing. See `LICENSE` for details.
