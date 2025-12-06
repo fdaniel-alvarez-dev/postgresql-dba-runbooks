@@ -1,0 +1,16 @@
+name: Docs Lint
+on:
+  pull_request:
+  push:
+    branches: [ main, master ]
+jobs:
+  markdownlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install markdownlint
+        run: |
+          npm install -g markdownlint-cli
+      - name: Lint Markdown
+        run: |
+          markdownlint "**/*.md" --ignore node_modules

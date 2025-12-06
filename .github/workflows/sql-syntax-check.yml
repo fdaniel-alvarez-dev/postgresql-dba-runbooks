@@ -1,0 +1,16 @@
+name: SQL Syntax Check
+on:
+  pull_request:
+  push:
+    branches: [ main, master ]
+jobs:
+  sqlfluff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install sqlfluff
+        run: |
+          pip install sqlfluff
+      - name: Lint SQL files
+        run: |
+          sqlfluff lint --dialect postgres
