@@ -1,0 +1,55 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors and tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.cache/
+*.egg-info/
+dist/
+build/
+
+# Node / frontend
+node_modules/
+
+# Environments and secrets
+.env
+.env.*
+.secret
+*.key
+*.pem
+
+# Logs and coverage
+*.log
+coverage/
+htmlcov/
+.tox/
+.nox/
+
+# Database dumps and artifacts
+*.sql
+*.sql.gz
+*.dump
+*.backup
+
+# Terraform / Ansible
+.terraform/
+terraform.tfstate*
+*.tfvars
+.ansible/
+
+# Notebooks
+.ipynb_checkpoints/
